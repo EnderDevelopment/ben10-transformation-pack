@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ben10:xlr8",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/xlr8"
+      },
+      "geometry": {
+        "default": "geometry.ben10.alien"
+      }
+    }
+  }
+}

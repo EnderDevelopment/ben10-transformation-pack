@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ben10:four_arms",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/four_arms"
+      },
+      "geometry": {
+        "default": "geometry.ben10.alien"
+      }
+    }
+  }
+}
